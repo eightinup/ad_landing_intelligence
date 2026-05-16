@@ -1,0 +1,430 @@
+id,niche,pattern_type,pattern_value,frequency,example_urls,created_at
+67,all,benefit,save time,2,"['https://demo.example.com/flowdesk-ai-trial', 'https://demo.example.com/creatoros-blueprint']",2026-05-16 05:40:12.624115
+68,all,benefit,automate lead follow-up,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.624125
+69,all,benefit,book more calls,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.624130
+70,all,benefit,получите персональный план,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624136
+71,all,benefit,reduce trial and error,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624144
+72,all,benefit,visible skin strategy,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624149
+73,all,benefit,save money,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624157
+74,all,benefit,healthy routine faster,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624160
+75,all,benefit,portable USB blender,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624167
+76,all,benefit,save time with simple workouts,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624173
+77,all,benefit,increase energy,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624178
+78,all,benefit,proven habit system,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624183
+79,all,benefit,build faster,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624188
+80,all,benefit,create a proven offer,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624193
+81,all,benefit,speak faster,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624203
+82,all,benefit,increase confidence,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624221
+83,all,benefit,practice real conversations,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624229
+84,all,benefit,increase conversion rate,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.624241
+85,all,benefit,reduce wasted ad spend,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.624248
+86,all,benefit,get clear action plan,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.624255
+87,all,benefit,create your course faster,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624259
+88,all,benefit,proven launch framework,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624265
+89,all,benefit,increase student sales,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624269
+90,all,benefit,find better rentals,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624274
+91,all,benefit,reduce analysis time,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624280
+199,SaaS,benefit,automate lead follow-up,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625591
+200,SaaS,benefit,book more calls,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625600
+201,SaaS,benefit,save time,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625603
+222,beauty clinic,benefit,получите персональный план,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625941
+223,beauty clinic,benefit,reduce trial and error,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625944
+224,beauty clinic,benefit,visible skin strategy,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625946
+245,ecommerce product,benefit,save money,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626059
+246,ecommerce product,benefit,healthy routine faster,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626062
+247,ecommerce product,benefit,portable USB blender,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626064
+267,fitness coaching,benefit,save time with simple workouts,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626174
+268,fitness coaching,benefit,increase energy,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626177
+269,fitness coaching,benefit,proven habit system,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626180
+293,info product,benefit,build faster,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626363
+294,info product,benefit,save time,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626368
+295,info product,benefit,create a proven offer,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626372
+317,language school,benefit,speak faster,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626597
+318,language school,benefit,increase confidence,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626601
+319,language school,benefit,practice real conversations,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626605
+341,marketing agency,benefit,increase conversion rate,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626749
+342,marketing agency,benefit,reduce wasted ad spend,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626751
+343,marketing agency,benefit,get clear action plan,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626753
+365,online course,benefit,create your course faster,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626859
+366,online course,benefit,proven launch framework,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626861
+367,online course,benefit,increase student sales,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626864
+390,real estate webinar,benefit,find better rentals,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626966
+391,real estate webinar,benefit,reduce analysis time,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626968
+392,real estate webinar,benefit,simple investment framework,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626970
+414,trading education,benefit,reduce emotional trades,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627069
+415,trading education,benefit,build a repeatable plan,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627071
+416,trading education,benefit,save time reviewing trades,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627073
+19,all,bonus,Bonus: onboarding template,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.621769
+20,all,bonus,Bonus: skin routine plan,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.621771
+21,all,bonus,Bonus: recipe ebook,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.621773
+22,all,bonus,Bonus: meal plan template,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.621777
+23,all,bonus,Bonus: travel workout plan,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.621779
+24,all,bonus,Bonus: Notion template,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.621781
+25,all,bonus,Bonus: launch email pack,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.621783
+26,all,bonus,Bonus: pronunciation drills,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.621785
+27,all,bonus,Bonus: meeting phrasebook,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.621788
+28,all,bonus,Bonus: CRO checklist,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.621790
+29,all,bonus,Bonus: ad angle map,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.621794
+30,all,bonus,Bonus: launch checklist,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.621796
+31,all,bonus,Bonus: email swipe file,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.621799
+32,all,bonus,Bonus: deal calculator,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.622933
+33,all,bonus,Bonus: inspection checklist,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.622985
+34,all,bonus,Bonus: trade journal template,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.623014
+35,all,bonus,Bonus: risk calculator,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.623020
+195,SaaS,bonus,Bonus: onboarding template,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625503
+218,beauty clinic,bonus,Bonus: skin routine plan,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625920
+241,ecommerce product,bonus,Bonus: recipe ebook,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626040
+262,fitness coaching,bonus,Bonus: meal plan template,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626154
+263,fitness coaching,bonus,Bonus: travel workout plan,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626156
+288,info product,bonus,Bonus: Notion template,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626312
+289,info product,bonus,Bonus: launch email pack,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626317
+312,language school,bonus,Bonus: pronunciation drills,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626556
+313,language school,bonus,Bonus: meeting phrasebook,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626558
+336,marketing agency,bonus,Bonus: CRO checklist,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626728
+337,marketing agency,bonus,Bonus: ad angle map,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626730
+359,online course,bonus,Bonus: launch checklist,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626834
+360,online course,bonus,Bonus: email swipe file,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626836
+385,real estate webinar,bonus,Bonus: deal calculator,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626944
+386,real estate webinar,bonus,Bonus: inspection checklist,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626947
+409,trading education,bonus,Bonus: trade journal template,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627048
+410,trading education,bonus,Bonus: risk calculator,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627050
+1,all,cta,Book a Call,4,"['https://demo.example.com/flowdesk-ai-trial', 'https://demo.example.com/peakform-12-week-transformation', 'https://demo.example.com/lingualaunch-intensive', 'https://demo.example.com/funnelforge-audit']",2026-05-16 05:40:12.621671
+2,all,cta,Get Access,3,"['https://demo.example.com/creatoros-blueprint', 'https://demo.example.com/coursecraft-growth-masterclass', 'https://demo.example.com/alphatrade-lab-bootcamp']",2026-05-16 05:40:12.621695
+3,all,cta,Claim Offer,2,"['https://demo.example.com/ecoblend-smart-bottle', 'https://demo.example.com/funnelforge-audit']",2026-05-16 05:40:12.621700
+4,all,cta,Join Now,2,"['https://demo.example.com/peakform-12-week-transformation', 'https://demo.example.com/alphatrade-lab-bootcamp']",2026-05-16 05:40:12.621703
+5,all,cta,Learn More,2,"['https://demo.example.com/coursecraft-growth-masterclass', 'https://demo.example.com/estate-webinar-investor-class']",2026-05-16 05:40:12.621705
+6,all,cta,Start Free Trial,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.621708
+7,all,cta,Get Started,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.621710
+8,all,cta,Book a Consultation,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.621713
+9,all,cta,Записаться,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.621715
+10,all,cta,Оставить заявку,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.621719
+11,all,cta,Order Now,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.621722
+12,all,cta,Buy Now,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.621725
+13,all,cta,Download Now,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.621728
+14,all,cta,Sign Up,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.621732
+15,all,cta,Start Today,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.621734
+16,all,cta,Enroll Now,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.621736
+17,all,cta,Register Now,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.621738
+18,all,cta,Save My Seat,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.621740
+192,SaaS,cta,Start Free Trial,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625475
+193,SaaS,cta,Book a Call,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625480
+194,SaaS,cta,Get Started,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625484
+215,beauty clinic,cta,Book a Consultation,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625908
+216,beauty clinic,cta,Записаться,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625911
+217,beauty clinic,cta,Оставить заявку,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625914
+239,ecommerce product,cta,Order Now,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626033
+240,ecommerce product,cta,Claim Offer,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626035
+260,fitness coaching,cta,Join Now,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626145
+261,fitness coaching,cta,Book a Call,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626147
+285,info product,cta,Buy Now,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626295
+286,info product,cta,Download Now,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626298
+287,info product,cta,Get Access,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626302
+309,language school,cta,Sign Up,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626545
+310,language school,cta,Start Today,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626548
+311,language school,cta,Book a Call,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626550
+334,marketing agency,cta,Book a Call,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626720
+335,marketing agency,cta,Claim Offer,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626722
+356,online course,cta,Enroll Now,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626823
+357,online course,cta,Get Access,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626825
+358,online course,cta,Learn More,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626828
+382,real estate webinar,cta,Register Now,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626935
+383,real estate webinar,cta,Save My Seat,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626937
+384,real estate webinar,cta,Learn More,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626939
+407,trading education,cta,Get Access,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627040
+408,trading education,cta,Join Now,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627042
+152,all,discount,40% off,2,"['https://demo.example.com/peakform-12-week-transformation', 'https://demo.example.com/lingualaunch-intensive']",2026-05-16 05:40:12.624911
+153,all,discount,34% off,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624917
+154,all,discount,Save 51%,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624921
+155,all,discount,50% off,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624924
+156,all,discount,Save 50%,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.624928
+254,ecommerce product,discount,34% off,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626096
+276,fitness coaching,discount,40% off,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626226
+302,info product,discount,Save 51%,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626427
+326,language school,discount,40% off,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626656
+375,online course,discount,50% off,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626898
+423,trading education,discount,Save 50%,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627105
+36,all,guarantee,14-day guarantee,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.623383
+37,all,guarantee,guarantee on consultation quality,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.623465
+38,all,guarantee,refund guarantee,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.623473
+39,all,guarantee,money-back guarantee,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.623482
+40,all,guarantee,30-day money-back guarantee,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.623493
+41,all,guarantee,7-day guarantee,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.623502
+42,all,guarantee,risk-free audit,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.623511
+43,all,guarantee,30-day guarantee,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.623518
+44,all,guarantee,risk-free enrollment,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.623524
+45,all,guarantee,7-day replay guarantee,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.623548
+46,all,guarantee,14-day refund guarantee,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.623554
+196,SaaS,guarantee,14-day guarantee,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625513
+219,beauty clinic,guarantee,guarantee on consultation quality,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625927
+242,ecommerce product,guarantee,refund guarantee,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626044
+264,fitness coaching,guarantee,money-back guarantee,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626161
+290,info product,guarantee,30-day money-back guarantee,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626326
+314,language school,guarantee,7-day guarantee,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626563
+338,marketing agency,guarantee,risk-free audit,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626735
+361,online course,guarantee,30-day guarantee,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626841
+362,online course,guarantee,risk-free enrollment,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626843
+387,real estate webinar,guarantee,7-day replay guarantee,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626953
+411,trading education,guarantee,14-day refund guarantee,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627054
+157,all,headline_word,without,4,"['https://demo.example.com/glowclinic-consultation', 'https://demo.example.com/peakform-12-week-transformation', 'https://demo.example.com/lingualaunch-intensive', 'https://demo.example.com/estate-webinar-investor-class']",2026-05-16 05:40:12.625154
+158,all,headline_word,turn,2,"['https://demo.example.com/flowdesk-ai-trial', 'https://demo.example.com/creatoros-blueprint']",2026-05-16 05:40:12.625160
+159,all,headline_word,find,2,"['https://demo.example.com/funnelforge-audit', 'https://demo.example.com/estate-webinar-investor-class']",2026-05-16 05:40:12.625166
+160,all,headline_word,missed,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625174
+161,all,headline_word,leads,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625181
+162,all,headline_word,booked,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625185
+163,all,headline_word,calls,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625190
+164,all,headline_word,follow-up,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625193
+165,all,headline_word,look,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625197
+166,all,headline_word,refreshed,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625202
+167,all,headline_word,guessing,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625205
+168,all,headline_word,which,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625209
+169,all,headline_word,treatment,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625227
+170,all,headline_word,need,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625231
+171,all,headline_word,make,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.625251
+172,all,headline_word,smoothies,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.625261
+173,all,headline_word,anywhere,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.625265
+174,all,headline_word,seconds,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.625268
+175,all,headline_word,lose,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.625272
+176,all,headline_word,pounds,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.625275
+177,all,headline_word,extreme,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.625288
+178,all,headline_word,diets,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.625294
+179,all,headline_word,endless,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.625298
+180,all,headline_word,cardio,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.625301
+181,all,headline_word,knowledge,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.625305
+208,SaaS,headline_word,turn,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625705
+209,SaaS,headline_word,missed,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625710
+210,SaaS,headline_word,leads,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625713
+211,SaaS,headline_word,booked,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625873
+212,SaaS,headline_word,calls,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625877
+213,SaaS,headline_word,follow-up,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625879
+231,beauty clinic,headline_word,look,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.626001
+232,beauty clinic,headline_word,refreshed,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.626004
+233,beauty clinic,headline_word,without,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.626006
+234,beauty clinic,headline_word,guessing,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.626010
+235,beauty clinic,headline_word,which,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.626013
+236,beauty clinic,headline_word,treatment,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.626015
+237,beauty clinic,headline_word,need,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.626017
+255,ecommerce product,headline_word,make,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626110
+256,ecommerce product,headline_word,smoothies,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626115
+257,ecommerce product,headline_word,anywhere,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626119
+258,ecommerce product,headline_word,seconds,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626122
+277,fitness coaching,headline_word,lose,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626245
+278,fitness coaching,headline_word,pounds,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626249
+279,fitness coaching,headline_word,without,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626254
+280,fitness coaching,headline_word,extreme,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626257
+281,fitness coaching,headline_word,diets,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626261
+282,fitness coaching,headline_word,endless,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626265
+283,fitness coaching,headline_word,cardio,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626268
+303,info product,headline_word,turn,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626494
+304,info product,headline_word,knowledge,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626503
+305,info product,headline_word,simple,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626507
+306,info product,headline_word,digital,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626510
+307,info product,headline_word,product,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626513
+327,language school,headline_word,speak,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626679
+328,language school,headline_word,english,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626684
+329,language school,headline_word,work,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626688
+330,language school,headline_word,without,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626691
+331,language school,headline_word,freezing,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626695
+332,language school,headline_word,meetings,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626701
+350,marketing agency,headline_word,find,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626797
+351,marketing agency,headline_word,revenue,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626800
+352,marketing agency,headline_word,leaks,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626802
+353,marketing agency,headline_word,funnel,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626804
+354,marketing agency,headline_word,week,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626807
+376,online course,headline_word,build,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626911
+377,online course,headline_word,profitable,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626913
+378,online course,headline_word,online,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626916
+379,online course,headline_word,course,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626918
+380,online course,headline_word,days,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626920
+400,real estate webinar,headline_word,find,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.627012
+401,real estate webinar,headline_word,first,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.627016
+402,real estate webinar,headline_word,cash-flow,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.627018
+403,real estate webinar,headline_word,rental,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.627020
+404,real estate webinar,headline_word,without,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.627022
+405,real estate webinar,headline_word,overpaying,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.627025
+424,trading education,headline_word,trade,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627116
+425,trading education,headline_word,repeatable,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627119
+426,trading education,headline_word,plan,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627122
+427,trading education,headline_word,instead,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627124
+428,trading education,headline_word,emotion,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627128
+111,all,lead_magnet,start free trial,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.624595
+112,all,lead_magnet,free skin assessment,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624601
+113,all,lead_magnet,free recipe ebook,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624615
+114,all,lead_magnet,free fitness assessment,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624626
+115,all,lead_magnet,free product idea scorecard,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624638
+116,all,lead_magnet,free level test,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624642
+117,all,lead_magnet,free funnel audit,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.624651
+118,all,lead_magnet,free guide: course launch checklist,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624656
+119,all,lead_magnet,free webinar,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624659
+120,all,lead_magnet,deal calculator,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624664
+121,all,lead_magnet,free trading plan worksheet,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.624671
+204,SaaS,lead_magnet,start free trial,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625650
+227,beauty clinic,lead_magnet,free skin assessment,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625963
+250,ecommerce product,lead_magnet,free recipe ebook,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626077
+272,fitness coaching,lead_magnet,free fitness assessment,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626201
+298,info product,lead_magnet,free product idea scorecard,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626397
+322,language school,lead_magnet,free level test,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626628
+346,marketing agency,lead_magnet,free funnel audit,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626767
+371,online course,lead_magnet,free guide: course launch checklist,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626881
+395,real estate webinar,lead_magnet,free webinar,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626985
+396,real estate webinar,lead_magnet,deal calculator,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626987
+419,trading education,lead_magnet,free trading plan worksheet,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627088
+47,all,pain_point,slow responses are expensive,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.623730
+48,all,pain_point,wasting time on manual follow-up,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.623742
+49,all,pain_point,дорого,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.623747
+50,all,pain_point,нет результата от кремов,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.623753
+51,all,pain_point,wasting money on expensive drinks,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.623759
+52,all,pain_point,no time for breakfast,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.623766
+53,all,pain_point,tired of no results,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.623774
+54,all,pain_point,struggling with expensive gym plans,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.623781
+55,all,pain_point,struggling with too many ideas,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.623785
+56,all,pain_point,no clear offer,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.623792
+57,all,pain_point,tired of studying grammar,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.623794
+58,all,pain_point,problem speaking in meetings,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.623803
+59,all,pain_point,wasting budget,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.623810
+60,all,pain_point,problem with low conversion rates,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.623819
+61,all,pain_point,tired of wasting time,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.623828
+62,all,pain_point,no results from posting content,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.623847
+63,all,pain_point,expensive markets,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.623855
+64,all,pain_point,confusing deal analysis,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.623861
+65,all,pain_point,tired of losing money,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.623864
+66,all,pain_point,no results from random signals,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.623870
+197,SaaS,pain_point,slow responses are expensive,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625525
+198,SaaS,pain_point,wasting time on manual follow-up,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625531
+220,beauty clinic,pain_point,дорого,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625933
+221,beauty clinic,pain_point,нет результата от кремов,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625935
+243,ecommerce product,pain_point,wasting money on expensive drinks,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626050
+244,ecommerce product,pain_point,no time for breakfast,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626053
+265,fitness coaching,pain_point,tired of no results,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626166
+266,fitness coaching,pain_point,struggling with expensive gym plans,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626169
+291,info product,pain_point,struggling with too many ideas,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626344
+292,info product,pain_point,no clear offer,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626349
+315,language school,pain_point,tired of studying grammar,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626575
+316,language school,pain_point,problem speaking in meetings,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626579
+339,marketing agency,pain_point,wasting budget,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626741
+340,marketing agency,pain_point,problem with low conversion rates,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626743
+363,online course,pain_point,tired of wasting time,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626851
+364,online course,pain_point,no results from posting content,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626853
+388,real estate webinar,pain_point,expensive markets,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626958
+389,real estate webinar,pain_point,confusing deal analysis,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626960
+412,trading education,pain_point,tired of losing money,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627061
+413,trading education,pain_point,no results from random signals,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627063
+142,all,price,$49,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.624860
+143,all,price,9900 ₸,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624864
+144,all,price,$39,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624868
+145,all,price,$299,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624871
+146,all,price,$97,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624875
+147,all,price,€149,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624879
+148,all,price,$750,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.624883
+149,all,price,$497,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624886
+150,all,price,Free,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624890
+151,all,price,$199,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.624893
+207,SaaS,price,$49,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625665
+230,beauty clinic,price,9900 ₸,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625976
+253,ecommerce product,price,$39,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626089
+275,fitness coaching,price,$299,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626219
+301,info product,price,$97,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626419
+325,language school,price,€149,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626649
+349,marketing agency,price,$750,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626780
+374,online course,price,$497,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626894
+399,real estate webinar,price,Free,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626999
+422,trading education,price,$199,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627100
+103,all,scarcity,limited seats,2,"['https://demo.example.com/flowdesk-ai-trial', 'https://demo.example.com/alphatrade-lab-bootcamp']",2026-05-16 05:40:12.624513
+104,all,scarcity,few spots left,2,"['https://demo.example.com/funnelforge-audit', 'https://demo.example.com/coursecraft-growth-masterclass']",2026-05-16 05:40:12.624518
+105,all,scarcity,мест осталось мало,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624523
+106,all,scarcity,limited quantity,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624527
+107,all,scarcity,few coaching spots left,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624537
+108,all,scarcity,limited bonus stack,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624543
+109,all,scarcity,limited group seats,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624546
+110,all,scarcity,only 100 seats left,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624548
+203,SaaS,scarcity,limited seats,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625644
+226,beauty clinic,scarcity,мест осталось мало,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625958
+249,ecommerce product,scarcity,limited quantity,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626073
+271,fitness coaching,scarcity,few coaching spots left,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626195
+297,info product,scarcity,limited bonus stack,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626390
+321,language school,scarcity,limited group seats,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626622
+345,marketing agency,scarcity,few spots left,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626762
+370,online course,scarcity,few spots left,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626877
+394,real estate webinar,scarcity,only 100 seats left,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626980
+418,trading education,scarcity,limited seats,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627083
+182,all,section_order,Hero -> Problem -> Features -> Pricing -> Testimonials -> CTA,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625389
+183,all,section_order,Hero -> Pain -> Benefits -> Form -> Social Proof -> CTA,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625396
+184,all,section_order,Hero -> Problem -> Benefits -> Social Proof -> Pricing -> FAQ -> CTA,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.625402
+185,all,section_order,Hero -> Pain -> Benefits -> Social Proof -> Pricing -> Guarantee -> CTA,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.625406
+186,all,section_order,Hero -> Lead Magnet -> Pain -> Benefits -> Bonuses -> Guarantee -> CTA,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.625410
+187,all,section_order,Hero -> Pain -> Benefits -> Testimonials -> Pricing -> CTA,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.625414
+188,all,section_order,Hero -> Problem -> Benefits -> Case Studies -> Offer -> CTA,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.625418
+189,all,section_order,Hero -> Pain -> Benefits -> Testimonials -> Pricing -> FAQ -> CTA,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.625422
+190,all,section_order,Hero -> Lead Magnet -> Pain -> Webinar -> Testimonials -> CTA,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.625432
+191,all,section_order,Hero -> Pain -> VSL -> Benefits -> Bonuses -> Guarantee -> CTA,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.625439
+214,SaaS,section_order,Hero -> Problem -> Features -> Pricing -> Testimonials -> CTA,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625895
+238,beauty clinic,section_order,Hero -> Pain -> Benefits -> Form -> Social Proof -> CTA,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.626024
+259,ecommerce product,section_order,Hero -> Problem -> Benefits -> Social Proof -> Pricing -> FAQ -> CTA,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626132
+284,fitness coaching,section_order,Hero -> Pain -> Benefits -> Social Proof -> Pricing -> Guarantee -> CTA,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626281
+308,info product,section_order,Hero -> Lead Magnet -> Pain -> Benefits -> Bonuses -> Guarantee -> CTA,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626530
+333,language school,section_order,Hero -> Pain -> Benefits -> Testimonials -> Pricing -> CTA,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626712
+355,marketing agency,section_order,Hero -> Problem -> Benefits -> Case Studies -> Offer -> CTA,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626814
+381,online course,section_order,Hero -> Pain -> Benefits -> Testimonials -> Pricing -> FAQ -> CTA,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626926
+406,real estate webinar,section_order,Hero -> Lead Magnet -> Pain -> Webinar -> Testimonials -> CTA,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.627031
+429,trading education,section_order,Hero -> Pain -> VSL -> Benefits -> Bonuses -> Guarantee -> CTA,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627134
+122,all,social_proof,Trusted by 900 sales teams,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.624728
+123,all,social_proof,rated 4.8 stars,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.624733
+124,all,social_proof,"2,100 happy clients",1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624739
+125,all,social_proof,отзывы клиентов,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624746
+126,all,social_proof,"18,000 bottles sold",1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624755
+127,all,social_proof,rated 4.7 stars,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624760
+128,all,social_proof,1200 client transformations,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624766
+129,all,social_proof,reviews from founders,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624772
+130,all,social_proof,"Used by 6,500 creators",1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624779
+131,all,social_proof,testimonial wall,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624783
+132,all,social_proof,"3,800 students",1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624788
+133,all,social_proof,reviews from managers,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624791
+134,all,social_proof,Trusted by agencies spending $2M/mo,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.624795
+135,all,social_proof,client case studies,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.624799
+136,all,social_proof,"Trusted by 4,200 students",1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624802
+137,all,social_proof,case studies from creators,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624806
+138,all,social_proof,"Attended by 18,000 investors",1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624811
+139,all,social_proof,case study rentals,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624816
+140,all,social_proof,"2,500 students trained",1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.624820
+141,all,social_proof,verified student reviews,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.624823
+205,SaaS,social_proof,Trusted by 900 sales teams,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625655
+206,SaaS,social_proof,rated 4.8 stars,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625658
+228,beauty clinic,social_proof,"2,100 happy clients",1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625969
+229,beauty clinic,social_proof,отзывы клиентов,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625971
+251,ecommerce product,social_proof,"18,000 bottles sold",1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626082
+252,ecommerce product,social_proof,rated 4.7 stars,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626084
+273,fitness coaching,social_proof,1200 client transformations,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626208
+274,fitness coaching,social_proof,reviews from founders,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626211
+299,info product,social_proof,"Used by 6,500 creators",1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626406
+300,info product,social_proof,testimonial wall,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626409
+323,language school,social_proof,"3,800 students",1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626636
+324,language school,social_proof,reviews from managers,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626641
+347,marketing agency,social_proof,Trusted by agencies spending $2M/mo,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626773
+348,marketing agency,social_proof,client case studies,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626775
+372,online course,social_proof,"Trusted by 4,200 students",1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626886
+373,online course,social_proof,case studies from creators,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626889
+397,real estate webinar,social_proof,"Attended by 18,000 investors",1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626992
+398,real estate webinar,social_proof,case study rentals,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626994
+420,trading education,social_proof,"2,500 students trained",1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627093
+421,trading education,social_proof,verified student reviews,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627095
+92,all,urgency,limited offer for beta teams,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.624375
+93,all,urgency,только сегодня,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.624381
+94,all,urgency,last chance sale,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.624386
+95,all,urgency,only today pricing,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.624390
+96,all,urgency,limited time download,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.624395
+97,all,urgency,only today,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.624400
+98,all,urgency,limited audit slots this month,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.624404
+99,all,urgency,limited time enrollment,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624431
+100,all,urgency,deadline Friday,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.624441
+101,all,urgency,webinar starts tonight,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.624449
+102,all,urgency,limited time cohort price,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.624455
+202,SaaS,urgency,limited offer for beta teams,1,['https://demo.example.com/flowdesk-ai-trial'],2026-05-16 05:40:12.625636
+225,beauty clinic,urgency,только сегодня,1,['https://demo.example.com/glowclinic-consultation'],2026-05-16 05:40:12.625951
+248,ecommerce product,urgency,last chance sale,1,['https://demo.example.com/ecoblend-smart-bottle'],2026-05-16 05:40:12.626069
+270,fitness coaching,urgency,only today pricing,1,['https://demo.example.com/peakform-12-week-transformation'],2026-05-16 05:40:12.626188
+296,info product,urgency,limited time download,1,['https://demo.example.com/creatoros-blueprint'],2026-05-16 05:40:12.626381
+320,language school,urgency,only today,1,['https://demo.example.com/lingualaunch-intensive'],2026-05-16 05:40:12.626612
+344,marketing agency,urgency,limited audit slots this month,1,['https://demo.example.com/funnelforge-audit'],2026-05-16 05:40:12.626758
+368,online course,urgency,limited time enrollment,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626869
+369,online course,urgency,deadline Friday,1,['https://demo.example.com/coursecraft-growth-masterclass'],2026-05-16 05:40:12.626872
+393,real estate webinar,urgency,webinar starts tonight,1,['https://demo.example.com/estate-webinar-investor-class'],2026-05-16 05:40:12.626975
+417,trading education,urgency,limited time cohort price,1,['https://demo.example.com/alphatrade-lab-bootcamp'],2026-05-16 05:40:12.627078

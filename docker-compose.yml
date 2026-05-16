@@ -1,0 +1,20 @@
+services:
+  ad-landing-intelligence:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "8501:8501"
+    environment:
+      - DATABASE_URL=sqlite:////app/data/ad_landing_intelligence.db
+      - HEADLESS=true
+    command: >
+      sh -c "apt-get update &&
+             apt-get install -y --no-install-recommends curl ca-certificates &&
+             pip install --no-cache-dir -r requirements.txt &&
+             playwright install --with-deps chromium &&
+             python -m app.cli init-db &&
+             python -m app.cli load-sample-data &&
+             python -m app.cli analyze &&
+             streamlit run dashboard/Home.py --server.address=0.0.0.0"
